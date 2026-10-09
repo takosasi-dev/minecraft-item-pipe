@@ -1,0 +1,84 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "ipipe:extract_pipe",
+      "menu_category": {
+        "category": "construction"
+      },
+      "states": {
+        "ipipe:has_item": [false, true],
+        "ipipe:up": [false, true],
+        "ipipe:down": [false, true],
+        "ipipe:north": [false, true],
+        "ipipe:south": [false, true],
+        "ipipe:east": [true, false],
+        "ipipe:west": [true, false]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.ipipe:extract_pipe.name",
+      "minecraft:geometry": {
+        "identifier": "geometry.ipipe_pipe",
+        "bone_visibility": {
+          "arm_up": "q.block_state('ipipe:up')",
+          "arm_down": "q.block_state('ipipe:down')",
+          "arm_north": "q.block_state('ipipe:north')",
+          "arm_south": "q.block_state('ipipe:south')",
+          "arm_east": "q.block_state('ipipe:east')",
+          "arm_west": "q.block_state('ipipe:west')"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "ipipe_extract_pipe",
+          "render_method": "blend",
+          "face_dimming": true,
+          "ambient_occlusion": 0
+        }
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:collision_box": {
+        "origin": [-4, 4, -4],
+        "size": [8, 8, 8]
+      },
+      "minecraft:selection_box": {
+        "origin": [-4, 4, -4],
+        "size": [8, 8, 8]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1
+      },
+      "minecraft:redstone_conductivity": {
+        "redstone_conductor": false,
+        "allows_wire_to_step_down": false
+      },
+      "minecraft:redstone_consumer": {
+        "min_power": 0,
+        "propagates_power": false
+      },
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('ipipe:has_item')",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "ipipe_extract_pipe_on",
+              "render_method": "blend",
+              "face_dimming": true,
+              "ambient_occlusion": 0
+            }
+          },
+          "minecraft:light_emission": 6
+        }
+      }
+    ]
+  }
+}

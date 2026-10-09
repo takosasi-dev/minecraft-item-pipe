@@ -1,0 +1,26 @@
+pack.name=Item Transport Pipes
+pack.description=Item transport pipes linking containers (normal / branch / filter)
+
+tile.ipipe:pipe.name=Transport Pipe
+tile.ipipe:branch_pipe.name=Branch Pipe
+tile.ipipe:filter_pipe.name=Filter Pipe
+
+entity.ipipe:buffer_carrier.name=Pipe Buffer
+
+ipipe.msg.take=Took %s out of the pipe
+ipipe.msg.put=Put %s into the pipe
+ipipe.msg.empty=This pipe is empty
+ipipe.msg.occupied=This pipe already holds an item
+ipipe.msg.powered=Halted by a redstone signal
+
+ipipe.msg.filter.added=Added %s to the filter
+ipipe.msg.filter.removed=Removed %s from the filter
+ipipe.msg.filter.full=All 3 filter slots are in use
+ipipe.msg.filter.cleared=Cleared the whole filter
+
+ipipe.ui.filter.title=Filter Pipe
+ipipe.ui.filter.body=Only registered items are pulled in. An empty filter lets everything through.§7Right-click while holding an item to add or remove it.§r
+ipipe.ui.filter.slot=Slot %s: %s
+ipipe.ui.filter.empty=(empty)
+ipipe.ui.filter.clear=Clear all
+ipipe.ui.filter.close=Close

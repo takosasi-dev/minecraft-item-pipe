@@ -1,0 +1,12 @@
+{
+  "name": "item-transport-pipes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "アイテム輸送パイプアドオン（Minecraft Bedrock）のソースツリー。BP/RP 本体は ItemPipeBP / ItemPipeRP。",
+  "scripts": {
+    "validate": "node tools/validate.cjs",
+    "test": "node tools/harness/test.mjs",
+    "check": "node tools/validate.cjs && node tools/harness/test.mjs"
+  }
+}

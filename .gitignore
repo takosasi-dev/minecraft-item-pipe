@@ -1,0 +1,19 @@
+# --- ビルド成果物(ソースからいつでも作り直せるので含めない) ---
+dist/
+*.mcaddon
+*.mcpack
+*.zip
+
+# --- Node(node_modules/@minecraft/ はテスト用に自作したスタブなので含める) ---
+node_modules/*
+!node_modules/@minecraft/
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- OS/エディタ ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

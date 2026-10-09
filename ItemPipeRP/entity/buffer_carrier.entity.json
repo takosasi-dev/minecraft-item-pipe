@@ -1,0 +1,18 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "ipipe:buffer_carrier",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/ipipe_blank"
+      },
+      "geometry": {
+        "default": "geometry.ipipe_buffer_carrier"
+      },
+      "render_controllers": []
+    }
+  }
+}

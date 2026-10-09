@@ -1,0 +1,26 @@
+pack.name=アイテム輸送パイプ
+pack.description=チェスト間をつなぐアイテム輸送パイプ（通常／分岐／フィルター）
+
+tile.ipipe:pipe.name=輸送パイプ
+tile.ipipe:branch_pipe.name=分岐パイプ
+tile.ipipe:filter_pipe.name=フィルターパイプ
+
+entity.ipipe:buffer_carrier.name=パイプ内部バッファ
+
+ipipe.msg.take=パイプから %s を取り出した
+ipipe.msg.put=パイプに %s を入れた
+ipipe.msg.empty=このパイプは空です
+ipipe.msg.occupied=このパイプは既に荷物を持っています
+ipipe.msg.powered=レッドストーン信号で停止中です
+
+ipipe.msg.filter.added=フィルターに %s を登録した
+ipipe.msg.filter.removed=フィルターから %s を解除した
+ipipe.msg.filter.full=フィルターは3枠すべて埋まっています
+ipipe.msg.filter.cleared=フィルターをすべて解除した
+
+ipipe.ui.filter.title=フィルターパイプ
+ipipe.ui.filter.body=登録したアイテムだけを吸い出します。空欄なら全アイテムを通します。§7アイテムを持った状態で右クリックすると登録／解除できます。§r
+ipipe.ui.filter.slot=枠%s: %s
+ipipe.ui.filter.empty=（空き）
+ipipe.ui.filter.clear=すべて解除
+ipipe.ui.filter.close=閉じる

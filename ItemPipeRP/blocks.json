@@ -1,0 +1,9 @@
+{
+  "format_version": [1, 1, 0],
+
+  "ipipe:pipe": { "sound": "metal" },
+  "ipipe:branch_pipe": { "sound": "metal" },
+  "ipipe:filter_pipe": { "sound": "metal" },
+  "ipipe:extract_pipe": { "sound": "metal" },
+  "ipipe:insert_pipe": { "sound": "metal" }
+}

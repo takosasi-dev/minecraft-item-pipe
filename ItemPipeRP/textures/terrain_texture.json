@@ -1,0 +1,38 @@
+{
+  "resource_pack_name": "ItemPipeRP",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "ipipe_pipe": {
+      "textures": "textures/blocks/ipipe_pipe"
+    },
+    "ipipe_pipe_on": {
+      "textures": "textures/blocks/ipipe_pipe_on"
+    },
+    "ipipe_branch_pipe": {
+      "textures": "textures/blocks/ipipe_branch_pipe"
+    },
+    "ipipe_branch_pipe_on": {
+      "textures": "textures/blocks/ipipe_branch_pipe_on"
+    },
+    "ipipe_filter_pipe": {
+      "textures": "textures/blocks/ipipe_filter_pipe"
+    },
+    "ipipe_filter_pipe_on": {
+      "textures": "textures/blocks/ipipe_filter_pipe_on"
+    },
+    "ipipe_extract_pipe": {
+      "textures": "textures/blocks/ipipe_extract_pipe"
+    },
+    "ipipe_extract_pipe_on": {
+      "textures": "textures/blocks/ipipe_extract_pipe_on"
+    },
+    "ipipe_insert_pipe": {
+      "textures": "textures/blocks/ipipe_insert_pipe"
+    },
+    "ipipe_insert_pipe_on": {
+      "textures": "textures/blocks/ipipe_insert_pipe_on"
+    }
+  }
+}
