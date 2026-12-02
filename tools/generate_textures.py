@@ -3,7 +3,7 @@
 アイテム輸送パイプアドオン — テクスチャ生成スクリプト
 
 外部素材を一切使わずに、16x16 のブロックテクスチャ・透明エンティティテクスチャ・
-pack_icon をプログラム的に生成する。バニラのテクスチャはコピーしていない。
+pack_icon(tools/art/pack_icon.png を写す)を作る。バニラのテクスチャはコピーしていない。
 
 使い方:
     python tools/generate_textures.py
@@ -129,24 +129,8 @@ def blank():
 
 
 def pack_icon():
-    size = 128
-    img = Image.new("RGBA", (size, size), (32, 38, 44, 255))
-    d = ImageDraw.Draw(img)
-    opaque_glass = (150, 206, 220, 255)
-    opaque_edge = (206, 238, 246, 255)
-    frame = (128, 140, 148, 255)
-    # 左右に伸びる細い管
-    d.rectangle([0, 54, size - 1, 73], fill=frame)
-    d.rectangle([0, 57, size - 1, 70], fill=opaque_glass)
-    d.rectangle([0, 58, size - 1, 60], fill=opaque_edge)
-    # 中央のコア（少し太い）
-    d.rectangle([48, 44, 79, 83], fill=opaque_glass, outline=frame)
-    d.rectangle([56, 52, 71, 75], fill=(255, 206, 116, 255))
-    d.rectangle([59, 56, 68, 71], fill=(255, 244, 208, 255))
-    # 流れているアイテムを示す粒
-    for x in (14, 98):
-        d.rectangle([x, 58, x + 11, 69], fill=(226, 176, 66, 255))
-    return img
+    """pack_icon は Blender で描いた立体の絵(tools/art/pack_icon.png、128x128)をそのまま使う。"""
+    return Image.open(os.path.join(ROOT, "tools", "art", "pack_icon.png"))
 
 
 def save(img, path):

@@ -1,6 +1,6 @@
-<img src="ItemPipeBP/pack_icon.png" alt="" width="96">
-
 # Minecraft 統合版(ItemPipe)
+
+![ItemPipe。木の箱が 2 つ、ガラスの角パイプでつながり、パイプの中を赤・緑・青・黄のアイテムの粒が流れ、真ん中のコアが橙に光っている](docs/hero.png)
 
 Minecraft 統合版(Bedrock Edition)向けのアイテム輸送アドオン。チェスト・樽・シュルカーボックスなどの
 コンテナの間をパイプでつなぎ、バニラのホッパーと同じ 8 tick(0.4 秒)間隔・1 個ずつで中身を運ぶ。
@@ -211,8 +211,9 @@ RP 側はレンダーコントローラーを空にして非表示にしてい�
 
 ステートの更新はグローバルタイマー(0.4 秒ごと)と、設置・破壊の瞬間に行う。
 インベントリのアイコン用に、`ipipe:east` / `ipipe:west` だけ既定値を `true` にしてあるので、
-手持ちのときは真っ直ぐな管に見える。テクスチャと pack_icon は `tools/generate_textures.py` が
-コードで描いたもので、バニラの素材は使っていない。
+手持ちのときは真っ直ぐな管に見える。テクスチャは `tools/generate_textures.py` が
+コードで描いたもので、バニラの素材は使っていない。pack_icon と README の見出しの絵(`docs/hero.png`)は
+Blender で描いた立体の絵で、pack_icon の元は `tools/art/pack_icon.png`。
 
 ---
 
